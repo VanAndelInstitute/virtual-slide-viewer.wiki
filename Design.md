@@ -45,3 +45,23 @@ S3 is ubiquitous, and thus easier to upload to from anywhere. However, serving f
 Deploy: SAM, CloudFormation
 ### Data transfer
 * DataSync
+
+# Access control
+## Identity Provider(s)
+Authenticate application users. Examples: Azure AD, NIH Login, Login.gov, AWS SSO.
+## Relying Party
+Request/receive authentication from IdP. Examples: Amazon Cognito.
+## Secure Token Service
+Obtain session authorization credentials for a given authenticated identity. Example: AWS STS.
+## Authorization service
+Example: AWS IAM.
+## Application user provisioning
+Example: Amazon Cognito user pools.
+### Authorization role/policy definitions
+Example: AWS IAM.
+### User identity to authorization mappings
+Example: Amazon Cognito user pool groups, Amazon Cognito identity pools.
+### Services authorization configuration
+Example: All AWS services.
+## Authentication UI
+Example: Amazon Cognito Hosted UI. AWS Amplify Authenticator component.
